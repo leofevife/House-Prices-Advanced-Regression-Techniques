@@ -4,7 +4,7 @@ Projeto de Machine Learning e Análise de Dados aplicado ao conjunto de dados [H
 
 ---
 
-## Sumario
+## Sumário
 
 - [Visao Geral](#visao-geral)
 - [Dataset](#dataset)
@@ -17,9 +17,9 @@ Projeto de Machine Learning e Análise de Dados aplicado ao conjunto de dados [H
 
 ---
 
-## Visao Geral
+## Visão Geral
 
-Este projeto percorre o pipeline completo de um projeto de ciencia de dados:
+Este projeto percorre o pipeline completo de um projeto de ciência de dados:
 
 1. **Analise Exploratoria de Dados (EDA)** — distribuicoes, correlacoes, tendencias temporais e impacto de variaveis categoricas.
 2. **Feature Engineering** — tratamento de valores ausentes, criacao de variaveis derivadas, codificacao e selecao de features.
